@@ -10,6 +10,14 @@
 
 A one-page A4 resume for MBA graduates and career switchers applying to consulting, finance, product and general management roles. Everything sits on one strong left edge under a very large, light name, with small spaced-capital section labels in a single vermilion accent and quiet right-aligned dates. No boxes, no tints, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for MBA graduates and career switchers applying to consulting, finance, product and general management roles.
+
+## Keywords
+
+Raster resume template, Raster resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
